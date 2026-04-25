@@ -15,8 +15,8 @@ export default async function BlogPage() {
 
   return (
     <div>
+     
       <h1>📝 Blog</h1>
-
       {posts.slice(0, 10).map((post) => (
         <div key={post.id}>
           <Link href={`/blog/${post.id}`}>{post.title}</Link>
